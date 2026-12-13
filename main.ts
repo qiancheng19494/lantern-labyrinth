@@ -175,3 +175,9 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Lantern Labyrinth entry: the dossier built above ships the offline maze
+// game in game/index.html together with its four screenshots, so judges can
+// play the exact build that was submitted for best-maze-game.
+const entryTitle = "Lantern Labyrinth";
+console.log(`${entryTitle}: dossier ready`);
